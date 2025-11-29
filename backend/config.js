@@ -1,0 +1,10 @@
+import dotenv from "dotenv";
+dotenv.config();
+export const MONGO_URI = process.env.MONGO_URI;
+export const JWT_SECRET = process.env.JWT_SECRET || "supersecretkey";
+export const STRIPE_SECRET = process.env.STRIPE_SECRET;
+export const RAZORPAY_KEY_ID = process.env.RAZORPAY_KEY_ID;
+export const RAZORPAY_KEY_SECRET = process.env.RAZORPAY_KEY_SECRET;
+export const OWNER_EMAIL = process.env.OWNER_EMAIL || "lordvijay143@gmail.com";
+export const PORT = process.env.PORT || 5000;
+export const STORE_NAME = process.env.STORE_NAME || "Vijaya Premium Exports";

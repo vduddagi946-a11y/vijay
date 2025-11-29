@@ -1,0 +1,9 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Dashboard</title></head><body>
+<h2>Admin Dashboard</h2>
+<p><a href="add-product.html">Add Product</a> | <a href="orders.html">Orders</a></p>
+<button onclick="logout()">Logout</button>
+<script>
+function logout(){ localStorage.removeItem('token'); location.href='/admin/login.html'; }
+</script>
+</body></html>

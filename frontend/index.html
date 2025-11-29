@@ -1,0 +1,20 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Vijaya Premium Exports</title></head>
+<body>
+<h1>Vijaya Premium Exports</h1>
+<div class="product-container"></div>
+<script>
+const BASE = "";
+async function loadProducts(){
+  try {
+    const res = await fetch('/api/products');
+    const products = await res.json();
+    const c = document.querySelector('.product-container');
+    c.innerHTML = products.map(p=>`<div><h3>${p.name}</h3><p>₹${p.price}</p></div>`).join('');
+  } catch(e){
+    document.querySelector('.product-container').innerText = 'Unable to load products';
+  }
+}
+loadProducts();
+</script>
+</body></html>
